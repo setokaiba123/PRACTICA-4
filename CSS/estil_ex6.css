@@ -1,0 +1,125 @@
+/* GENERAL */
+body {
+    font-family: Verdana;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* BLOC TÍTOL */
+.bloc_titol {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 30px 0;
+    background: linear-gradient(to right, #d0e4ff, #ffffff);
+}
+
+h1 {
+    color: blue;
+    font-family: monospace;
+    font-size: 3rem;
+    margin: 0;
+}
+
+.foto {
+    width: 35%;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #0003;
+}
+
+/* BLOC DOBLE */
+.bloc_doble {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    gap: 30px;
+}
+
+.bloc_infoSS, .bloc_planetes {
+    width: 50%;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #0002;
+}
+
+/* TEXT */
+p {
+    text-align: justify;
+    font-size: medium;
+}
+
+b {
+    color: blue;
+    text-decoration: overline;
+}
+
+/* LLISTES */
+ul {
+    list-style-type: square;
+    padding-left: 25px;
+}
+
+ol {
+    list-style-type: decimal-leading-zero;
+    padding-left: 25px;
+}
+
+/* TAULES */
+.bloc_taules {
+    padding: 30px;
+}
+
+table {
+    width: 60%;
+    margin: 20px auto;
+    border: 2px solid black;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 10px #0002;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+td, th {
+    border: 2px solid black;
+    padding: 25px;
+    text-align: center;
+}
+
+/* GALERIA */
+.bloc_galeria {
+    padding: 30px;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 220px;
+    border-radius: 10px;
+    border: 2px solid #000;
+    box-shadow: 0 0 10px #0003;
+}
+
+/* PEU */
+.bloc_peu {
+    background: #222;
+    padding: 20px;
+}
+
+.bloc_peu h5 {
+    color: orange;
+    font-family: monospace;
+    text-align: right;
+    margin: 0;
+}

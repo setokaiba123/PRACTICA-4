@@ -1,0 +1,50 @@
+/* Cos */
+body {
+    background-color: #FBF37D;
+    font-family: fantasy;
+}
+
+/* Títol h1 */
+h1 {
+    color: #4d194d;
+    font-family: monospace;
+    text-align: left;
+    font-style: italic;
+}
+
+/* Títol h6 */
+h6 {
+    color: #993366;
+    font-family: monospace;
+    text-align: right;
+}
+
+/* Paràgraf */
+p {
+    font-size: 150%;
+    text-align: justify;
+    text-indent: 10%;
+}
+
+/* Negreta */
+b {
+    color: #990099;
+    text-decoration: overline;
+}
+
+/* Imatge */
+img {
+    border-style: dotted;
+    width: 15%;
+    height: 15%;
+}
+
+/* Llista no ordenada */
+ul {
+    list-style-type: square;
+}
+
+/* Llista ordenada */
+ol {
+    list-style-type: lower-greek;
+}

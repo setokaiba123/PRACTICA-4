@@ -1,0 +1,120 @@
+/* 1. Configuració General i Parallax */
+body {
+    font-family: Verdana, Geneva, sans-serif; /* [cite: 322] */
+    margin: 0;
+    padding: 0;
+    background-image: url('https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=1920&q=80');
+    background-attachment: fixed; /* Efecte Parallax  */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* 2. Estils de text i títols */
+h1 {
+    color: blue; /* [cite: 324] */
+    font-family: monospace; /* [cite: 324] */
+    text-align: center; /* [cite: 324] */
+}
+
+h5 {
+    color: orange; /* [cite: 325] */
+    font-family: monospace; /* [cite: 325] */
+    text-align: right; /* [cite: 325] */
+}
+
+p {
+    font-size: medium; /* [cite: 326] */
+    text-align: justify; /* [cite: 326] */
+}
+
+/* Negreta: color blau i subratllat per dalt [cite: 328] */
+b, strong {
+    color: blue;
+    text-decoration: overline;
+}
+
+/* 3. Estructura de Blocs (Maquetació Exercici 6/7) [cite: 342, 343] */
+section, footer {
+    background-color: rgba(255, 255, 255, 0.85); 
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.bloc_doble {
+    display: flex;
+    gap: 20px;
+    border: none;
+    padding: 0;
+    background: none;
+}
+
+.bloc_infoSS, .bloc_planetes {
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 1px solid black;
+    padding: 20px;
+}
+
+/* 4. Taules amb els colors de la imatge [cite: 361, 362] */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+td {
+    border: 1px solid black; /* Vora sòlida [cite: 339] */
+    padding: 25px; /* Espai de 25px [cite: 339] */
+    color: black;
+}
+
+/* Taula Característiques Físiques (Groc/Taronja) */
+.col1 {
+    background-color: #ffbc00; /* Taronja intens de la imatge */
+    font-weight: bold;
+    width: 30%;
+}
+
+.col2 {
+    background-color: #ffff99; /* Groc clar de la imatge */
+}
+
+/* Taula Característiques Atmosfèriques (Salmó/Blanc) */
+.col3 {
+    background-color: #ffbd88; /* Color salmó de la imatge */
+    font-weight: bold;
+    width: 30%;
+}
+
+.col4 {
+    background-color: #ffffff; /* Blanc de la imatge */
+}
+
+/* 5. Altres elements */
+ul {
+    list-style-type: square; /* Estil quadre [cite: 331] */
+}
+
+ol {
+    list-style-type: decimal-leading-zero; /* 01, 02... [cite: 337] */
+}
+
+.foto {
+    display: block;
+    margin: 0 auto;
+    width: 40%; /* Tamany al 40% [cite: 327] */
+}
+
+.galeria {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.galeria img {
+    width: 180px;
+    border: 1px solid blue;
+}

@@ -1,0 +1,61 @@
+/* 1. Cos: tipus de lletra Trebuchet MS */
+body {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+/* 2. Taula: títol a dalt i a la dreta, vora doble */
+table {
+    caption-side: top;
+    border: 4px double black; /* Vora doble segons enunciat */
+    border-collapse: collapse;
+    width: 100%;
+}
+
+caption {
+    text-align: right;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* 3. Cel·les: vora sòlida unificada, color #380B61 i padding de 20px */
+th, td {
+    border: 1px solid black;
+    color: #380B61;
+    padding: 20px;
+}
+
+/* 4. Aliniació de text segons la classe */
+.bold {
+    font-weight: bold;
+    text-align: center; /* Cel·la en negreta: text centrat */
+}
+
+.normal {
+    text-align: right; /* Cel·la normal: text a la dreta */
+}
+
+/* 5. Colors segons la imatge proporcionada */
+
+/* Primera cel·la (Hores/Dilluns) - Blau molt fosc */
+th.col1 {
+    background-color: #001a4d;
+    color: white; /* Per a que es llegeixi bé sobre el fosc */
+}
+
+/* Capçaleres de dies (Dilluns a Divendres) - Blau cel brillant */
+th.col2, th.col3, th.col4, th.col5, th.col6 {
+    background-color: #00acee;
+    color: white;
+}
+
+/* Tota la columna d'hores - Blau mitjà */
+td.col1 {
+    background-color: #4f81bd;
+    color: white;
+}
+
+/* Fila del PATI (la tercera fila de dades) - Blau molt clar */
+/* Fem servir el selector tr:nth-child(4) perquè la fila 1 és th, la 2 i 3 són hores */
+tr:nth-child(4) td.normal {
+    background-color: #95c8d8;
+}

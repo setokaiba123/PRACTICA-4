@@ -1,0 +1,148 @@
+/* 1. Reset i Fonts (Estil professional tipus Framework) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0b0d17; /* Blau espai profund */
+    color: #e0e0e0;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* 2. Capçalera amb Gradient */
+.capcalera {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(11, 13, 23, 0.4), #0b0d17),
+                url('https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+h1 {
+    font-size: 5rem;
+    font-family: 'Courier New', Courier, monospace;
+    color: #ff4d4d; /* Vermell Mart */
+    text-transform: uppercase;
+    letter-spacing: 15px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px rgba(255, 77, 77, 0.6);
+}
+
+.foto {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #ff4d4d;
+    box-shadow: 0 0 30px rgba(255, 77, 77, 0.4);
+    transition: transform 0.5s ease;
+}
+
+.foto:hover {
+    transform: rotate(360deg) scale(1.1);
+}
+
+/* 3. Efecte Parallax Intermig */
+.parallax {
+    height: 300px;
+    background-image: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1920&q=80');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-top: 2px solid #ff4d4d;
+    border-bottom: 2px solid #ff4d4d;
+}
+
+/* 4. Seccions tipus "Cards" */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-left: 5px solid #ff4d4d;
+    border-radius: 0 15px 15px 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    color: #ff4d4d;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 77, 77, 0.3);
+    padding-bottom: 10px;
+}
+
+/* 5. Taules Modernes */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tr:hover {
+    background: rgba(255, 77, 77, 0.1);
+}
+
+caption {
+    font-weight: bold;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+/* 6. Galeria d'imatges */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    filter: grayscale(50%);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.galeria img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+    border: 2px solid #ff4d4d;
+}
+
+/* 7. Llistes i Peu */
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+b {
+    color: #ff4d4d;
+    text-decoration: none; /* Netegem el subratllat antic */
+}
+
+h5 {
+    text-align: right;
+    padding: 40px;
+    color: #666;
+    font-family: monospace;
+}
